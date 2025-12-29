@@ -1,0 +1,78 @@
+/* ---------- Navbar ---------- */
+#mainNav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand u {
+  text-decoration: none;
+}
+
+.navbar-nav .nav-link:hover {
+  text-decoration: underline;
+  color: #ffd700 !important; /* golden hover */
+}
+
+/* ---------- Container Fix ---------- */
+.container {
+  width: 100%;
+  margin-top: 50px;
+  padding: 0 15px;
+}
+
+/* ---------- Typing Text Animation ---------- */
+.typing-text {
+  font-weight: 600;
+  color: #343a40;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 3px solid #007bff;
+  width: 0;
+  display: inline-block;
+  animation: typing 6s steps(50, end) forwards, blink 0.75s step-end infinite;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 47ch; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* ---------- Name Wrapping Fix ---------- */
+.name-nowrap {
+  white-space: nowrap;
+  display: inline-block;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+/* ---------- Responsive Hero Section Column Fix ---------- */
+@media (min-width: 992px) {
+  .hero .col-lg-6 {
+    min-width: 600px;
+  }
+}
+
+/* ---------- Smooth Scroll ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+
+h1,h3{
+  font-weight: 900;
+}
